@@ -1,0 +1,80 @@
+{
+  "generated_at": "2026-12-19T10:31:05Z",
+  "runs_per_item": 3,
+  "engine": {
+    "ubs_sha": "b61e464",
+    "ubs_version": "5.4.16",
+    "ast_grep": "ast-grep 0.45.3"
+  },
+  "host": {
+    "cores": 4,
+    "os": "Linux"
+  },
+  "corpus": [
+    {
+      "name": "fixtures",
+      "files": 653,
+      "lines": 75562,
+      "runs": 3,
+      "wall_s": 301.864,
+      "wall_s_min": 301.84,
+      "wall_s_max": 301.874,
+      "cpu_s": 7.36,
+      "rss_mb": 273,
+      "exit_codes": [
+        2
+      ],
+      "timeouts": 1,
+      "profile_total_ms": 301464,
+      "totals": {
+        "critical": 887,
+        "warning": 1335,
+        "info": 2812,
+        "files": 475
+      }
+    },
+    {
+      "name": "synthetic-50k",
+      "files": 367,
+      "lines": 49637,
+      "runs": 3,
+      "wall_s": 301.249,
+      "wall_s_min": 301.235,
+      "wall_s_max": 301.25,
+      "cpu_s": 4.82,
+      "rss_mb": 55,
+      "exit_codes": [
+        2
+      ],
+      "timeouts": 1,
+      "profile_total_ms": 300950,
+      "totals": {
+        "critical": 379,
+        "warning": 622,
+        "info": 1457,
+        "files": 250
+      }
+    }
+  ],
+  "single_file": {
+    "name": "single-file",
+    "file": "test-suite/python/clean/clean_async_security.py",
+    "runs": 3,
+    "mode": "text",
+    "meta_ms": [
+      529,
+      535,
+      527
+    ],
+    "module_ms": [
+      1203,
+      1208,
+      1215
+    ],
+    "meta_ms_p50": 529,
+    "module_ms_p50": 1208,
+    "overhead_ms_p50": -674,
+    "overhead_ms_p95": -673,
+    "target_overhead_ms_p95": 150
+  }
+}
